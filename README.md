@@ -11,17 +11,28 @@ A Pathfinder 2nd Edition spell tracker for prepared casters. Build virtual spell
 You can also run it locally by opening `index.html` in a modern browser. No build step or server is needed.
 
 ## Features
-- Create, rename and delete spell lists (delete from the home page).
-- A warning appears if you name a list the same as an existing one.
-- Search the spell library by name, and filter by rank, tradition and rarity.
-- Spell details show only the fields a spell has, plus a rarity tag for Uncommon and Rare spells.
-- Add a spell at its normal rank or heighten it to any higher rank, up to Rank 10. Cantrips have no prepared count.
+- Create, rename and delete spell lists. Delete buttons are on the home page, and a warning appears if you name a list the same as an existing one.
+- Search 70 spells by name, and filter by rank (Cantrip to Rank 10), tradition and rarity.
+- Spell detail pages show only the fields a spell has (range, area, targets, defense, damage, heightened effect, duration), the full effect text, and a rarity tag for Uncommon and Rare spells.
+- Spells with saving throws list their results (Critical Success, Success, Failure, Critical Failure) stacked for quick scanning.
+- Add a spell at its normal rank or heighten it to any higher rank, up to Rank 10. Cantrips have no prepared count. Heightened damage updates on a list card for simple extra-dice spells.
 - Track how many copies of a spell are prepared by typing a number or using the arrows.
-- Optional spell-removal confirmation, controlled from the Profile page or the “Don’t ask again” switch.
-- Demo accounts, profile icon and password screens. Light and dark mode.
+- Filter a list by prepared rank.
+- Spell-removal confirmation, controlled from the Profile page or the “Don’t ask again” switch (the two are linked).
+- Profile icons: pick one of the built-in icons or upload your own pictures, confirm your choice, and delete icons you don’t want.
+<<<<<<< HEAD
+- Demo accounts (any username and password logs in), password screens, drop-down menu, and a Dark Mode switch on the Profile page.
+- Delete a list with the trash can button on its page, and reset the search filters with Clear Filters.
+=======
+- Demo accounts, password screens, drop-down menu, light and dark mode.
+>>>>>>> 46e852fb401a16952cca560424c8af20f63ec974
 
 ## Notes
-- Lists, settings and demo accounts are saved in the browser’s local storage on the device where they were made.
+- Lists, settings, uploaded pictures and demo accounts are saved in the browser’s local storage on the device where they were made.
 - Accounts are a front-end demo only: no backend, real login, email or sync. Don’t use a real password.
-- Spell data is a small sample, not a complete rules database. Some entries are placeholders. Check details against Archives of Nethys (https://2e.aonprd.com).
+- Spell text comes from the Pathfinder 2e data on Archives of Nethys (https://2e.aonprd.com) and the Foundry PF2e data files. The library is a sample, not a complete rules database, so check details against the official rules.
+<<<<<<< HEAD
+- Microsoft Clarity analytics (project zqmefgtobr) is loaded from `index.html`. Remove that script tag if you do not want visits recorded.
+=======
+>>>>>>> 46e852fb401a16952cca560424c8af20f63ec974
 - Unofficial fan project, not affiliated with Paizo.
