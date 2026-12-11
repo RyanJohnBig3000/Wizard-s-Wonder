@@ -20,7 +20,7 @@ You can also run it locally by opening `index.html` in a modern browser. No buil
 - Filter a list by prepared rank.
 - Spell-removal confirmation, controlled from the Profile page or the “Don’t ask again” switch (the two are linked).
 - Profile icons: pick one of the built-in icons or upload your own pictures, confirm your choice, and delete icons you don’t want.
-- Demo accounts (any username and password logs in), password screens, drop-down menu, and a Dark Mode switch on the Profile page.
+- Demo accounts, password screens, drop-down menu, and light and dark mode.
 - Delete a list with the trash can button on its page, and reset the search filters with Clear Filters.
 
 ## Notes
