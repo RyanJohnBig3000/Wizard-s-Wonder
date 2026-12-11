@@ -20,19 +20,12 @@ You can also run it locally by opening `index.html` in a modern browser. No buil
 - Filter a list by prepared rank.
 - Spell-removal confirmation, controlled from the Profile page or the “Don’t ask again” switch (the two are linked).
 - Profile icons: pick one of the built-in icons or upload your own pictures, confirm your choice, and delete icons you don’t want.
-<<<<<<< HEAD
 - Demo accounts (any username and password logs in), password screens, drop-down menu, and a Dark Mode switch on the Profile page.
 - Delete a list with the trash can button on its page, and reset the search filters with Clear Filters.
-=======
-- Demo accounts, password screens, drop-down menu, light and dark mode.
->>>>>>> 46e852fb401a16952cca560424c8af20f63ec974
 
 ## Notes
 - Lists, settings, uploaded pictures and demo accounts are saved in the browser’s local storage on the device where they were made.
 - Accounts are a front-end demo only: no backend, real login, email or sync. Don’t use a real password.
 - Spell text comes from the Pathfinder 2e data on Archives of Nethys (https://2e.aonprd.com) and the Foundry PF2e data files. The library is a sample, not a complete rules database, so check details against the official rules.
-<<<<<<< HEAD
 - Microsoft Clarity analytics (project zqmefgtobr) is loaded from `index.html`. Remove that script tag if you do not want visits recorded.
-=======
->>>>>>> 46e852fb401a16952cca560424c8af20f63ec974
 - Unofficial fan project, not affiliated with Paizo.
